@@ -1,0 +1,33 @@
+export const colors = {
+  bg: '#0B0E12',
+  bgRaised: '#12171D',
+  surface: '#171D25',
+  surface2: '#232A33',
+  surface3: '#2C343F',
+  line: 'rgba(244,247,251,0.08)',
+  lineStrong: 'rgba(244,247,251,0.16)',
+  text: '#F4F7FB',
+  muted: '#9AA6B2',
+  faint: '#6E7A86',
+  lime: '#FF5C39',
+  limeInk: '#1C0B07',
+  limeDim: 'rgba(255,92,57,0.16)',
+  paper: '#F4F7FB',
+  paperInk: '#0B0E12',
+  amber: '#E7B15A',
+  live: '#FF5C39',
+  up: '#7DDCB0',
+  down: '#FF7A86',
+  blue: '#A9C4FF',
+  white: '#FFFFFF',
+};
+
+export const type = {
+  display: 'Syne_800ExtraBold',
+  title: 'Syne_700Bold',
+  body: 'Outfit_400Regular',
+  medium: 'Outfit_500Medium',
+  semibold: 'Outfit_600SemiBold',
+  mono: 'IBMPlexMono_500Medium',
+  monoBold: 'IBMPlexMono_600SemiBold',
+};
